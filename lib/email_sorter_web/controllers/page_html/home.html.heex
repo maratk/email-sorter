@@ -1,0 +1,48 @@
+<Layouts.app flash={@flash} is_authenticated={@is_authenticated} user_email={@user_email}>
+  <div class="px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+    <div class="mx-auto max-w-2xl">
+      <div class="text-center">
+        <h1 class="text-[2rem] font-semibold leading-10 tracking-tighter text-balance">
+          Sort your gmail out!
+        </h1>
+        <p class="mt-4 leading-7 text-base-content/70">
+          Organize your Gmail with intelligent categorization powered by AI. Get your inbox sorted automatically and
+          never lose track of important emails again.
+        </p>
+      </div>
+
+      <div class="flex">
+        <div class="w-full sm:w-auto">
+          <div class="mt-10 grid grid-cols-1 gap-x-6 gap-y-4 sm:grid-cols-3">
+            <div class="group relative rounded-box px-6 py-4 text-sm font-semibold leading-6 sm:py-6 opacity-50 cursor-not-allowed">
+              <span class="absolute inset-0 rounded-box bg-base-200 transition"></span>
+              <span class="relative flex items-center gap-4 sm:flex-col text-base-content">
+                <.icon name="hero-link" class="h-6 w-6" /> Connect another Inbox
+              </span>
+            </div>
+            <.link
+              navigate={~p"/categories"}
+              class="group relative rounded-box px-6 py-4 text-sm font-semibold leading-6 sm:py-6 transition-all"
+            >
+              <span class="absolute inset-0 rounded-box bg-base-200 transition group-hover:bg-base-300 sm:group-hover:scale-105">
+              </span>
+              <span class="relative flex items-center gap-4 sm:flex-col text-base-content">
+                <.icon name="hero-folder" class="h-6 w-6" /> Categories
+              </span>
+            </.link>
+            <.link
+              navigate={~p"/categories/new"}
+              class="group relative rounded-box px-6 py-4 text-sm font-semibold leading-6 sm:py-6 transition-all"
+            >
+              <span class="absolute inset-0 rounded-box bg-base-200 transition group-hover:bg-base-300 sm:group-hover:scale-105">
+              </span>
+              <span class="relative flex items-center gap-4 sm:flex-col text-base-content">
+                <.icon name="hero-plus" class="h-6 w-6" /> Add Category
+              </span>
+            </.link>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</Layouts.app>
